@@ -1,4 +1,4 @@
-"""Build the active download site with one unchanged ZIP archive."""
+"""Prepare the unchanged ZIP archive served directly by the download site."""
 import argparse
 import hashlib
 from pathlib import Path
@@ -26,10 +26,6 @@ def main():
         shutil.copyfile(source, ARCHIVE)
     data = ARCHIVE.read_bytes()
     checksum = hashlib.sha256(data).hexdigest()
-    size = f'{len(data) / 1024 / 1024:.1f} MB'
-    template = (ROOT / 'scripts/index.template.html').read_text(encoding='utf-8')
-    html = template.replace('{{SIZE}}', size).replace('{{VERSION}}', checksum[:12])
-    (SITE / 'index.html').write_text(html, encoding='utf-8', newline='\n')
     print(f'Published download 1: {len(data)} bytes; SHA-256 {checksum}')
 
 
