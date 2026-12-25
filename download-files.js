@@ -1,9 +1,9 @@
-export const RELEASE = "https://github.com/Denyinghanabi/yingde-tea-downloads/releases/download/modules-20261226-0015/";
+export const RELEASE = "https://github.com/Denyinghanabi/yingde-tea-downloads/releases/download/modules-b-31e2cf4efd11/";
 export const FILES = {
   "/downloads/2.zip": {
     "asset": "2.zip",
-    "bytes": 297918819,
-    "sha256": "92e1e581f741d1596f8d75f583aa62ed5969ffb8ac359ad9ed89dcf12e54c144"
+    "bytes": 281251855,
+    "sha256": "31e2cf4efd11b8ffccb4c8c5d29e64b407df07cc9c4ac49b06e24588236cfaa3"
   },
   "/downloads/3.zip": {
     "asset": "3.zip",
