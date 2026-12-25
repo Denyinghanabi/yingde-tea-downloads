@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>html,body{margin:0;background:#090909}iframe{display:none}</style>
+</head>
+<body>
+  <script>
+    // Each attachment needs its own navigation to start a separate download.
+    ['1.zip', '2.zip', '3.zip'].forEach((name, index) => {
+      setTimeout(() => {
+        const frame = document.createElement('iframe');
+        frame.hidden = true;
+        frame.title = name;
+        frame.src = '/downloads/' + name;
+        document.body.appendChild(frame);
+      }, index * 800);
+    });
+  </script>
+</body>
+</html>

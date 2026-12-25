@@ -6,7 +6,7 @@
   "assets": {
     "directory": "./site",
     "binding": "ASSETS",
-    "run_worker_first": ["/", "/index.html"],
+    "run_worker_first": ["/downloads/2.zip", "/downloads/3.zip"],
     "not_found_handling": "none"
   },
   "routes": [

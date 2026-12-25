@@ -1,0 +1,23 @@
+[
+  {
+    "name": "1.zip",
+    "module": "A",
+    "bytes": 149184,
+    "sha256": "ad26f54c6cf09a7dc8de738455da28c1f39593746359c3a470fceefceaf3437f",
+    "storage": "static"
+  },
+  {
+    "name": "2.zip",
+    "module": "B",
+    "bytes": 297918819,
+    "sha256": "92e1e581f741d1596f8d75f583aa62ed5969ffb8ac359ad9ed89dcf12e54c144",
+    "storage": "release"
+  },
+  {
+    "name": "3.zip",
+    "module": "C",
+    "bytes": 28068735,
+    "sha256": "1e9ef2ef305bb808a21db9d88e19c493d4c683f68e302541a93ed55cc0d298cc",
+    "storage": "release"
+  }
+]
